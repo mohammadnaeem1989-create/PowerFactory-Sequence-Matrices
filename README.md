@@ -20,5 +20,7 @@ This repository contains Python scripts to calculate the **Positive, Negative, a
 3. Select either `Passive Method - Matrix Calculation` or `Active Method - Matrix Calculation`.
 4. The matrices will be printed in the output window and exported to your Desktop as xlsx files.
 
+## The Examples were taken from Stevenson book power system analysis
+
 ## 🤝 Acknowledgements
 Developed with the assistance of **DeepSeek AI** for advanced Python logic, matrix reduction, and PowerFactory API attribute mapping.
